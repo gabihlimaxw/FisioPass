@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fisio Pass - Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles/style.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="logo-container">
+            <img src="./src/assets/images/logofisiopass.svg" alt="Logo FisioPass">
+        </div>
+
+        <ul class="nav-menu">
+            <li class="nav-item">
+                <a class="nav-link"><i class="fa-solid fa-house"></i> Página inicial</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link active"><i class="fa-solid fa-users"></i> Pacientes</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link"><i class="fa-solid fa-clipboard-list"></i> Planos</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link"><i class="fa-solid fa-dumbbell"></i> Exercicio</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link"><i class="fa-solid fa-chart-simple"></i> Relatório</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link"><i class="fa-regular fa-envelope"></i> Mensagens</a>
+            </li>
+        </ul>
+
+        <ul class="nav-menu bottom-nav">
+            <li class="nav-item">
+                <a class="nav-link"><i class="fa-solid fa-gear"></i> Configurações</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link"><i class="fa-solid fa-arrow-right-from-bracket"></i> Sair</a>
+            </li>
+        </ul>
+    </aside>
+
+    <main class="main-content">
+        
+        <header>
+            <div class="header-title">
+                <h1>Área do Fisioterapeuta</h1>
+                <p>Gerencie seus pacientes e planos de tratamento</p>
+            </div>
+            <div class="header-actions">
+                <div class="search-bar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Buscar paciente...">
+                </div>
+                <button class="btn-icon"><i class="fa-regular fa-bell"></i></button>
+                <img src="https://i.pravatar.cc/150?img=11" alt="Perfil" class="profile-pic">
+            </div>
+        </header>
+
+        <section class="top-cards">
+            <div class="card">
+                <i class="fa-solid fa-user-group"></i>
+                <h3>Lista de pacientes</h3>
+                <p>Visualize e gerencie<br>seus pacientes</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-clipboard-check"></i>
+                <h3>Criar novo plano</h3>
+                <p>Elabore um novo plano<br>de tratamento</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-dumbbell"></i>
+                <h3>Exercicios</h3>
+                <p>Gerencie sua biblioteca<br>de exercicios</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-chart-column"></i>
+                <h3>Relatórios</h3>
+                <p>Acompanhe resultados<br>e evolução</p>
+            </div>
+        </section>
+
+        <section class="dashboard-grid">
+            
+            <div class="widget">
+                <h3 class="widget-title">Pacientes recentes</h3>
+                <table class="patient-table">
+                    <thead>
+                        <tr>
+                            <th>Pacientes</th>
+                            <th>Última atividade</th>
+                            <th>Progresso</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <div class="patient-info">
+                                    <div class="avatar">JC</div>
+                                    <span class="patient-name">Jade Campos</span>
+                                </div>
+                            </td>
+                            <td>08/05/2026</td>
+                            <td>
+                                <div class="progress-cell">
+                                    <span>72%</span>
+                                    <div class="progress-bar-container">
+                                        <div class="progress-fill" style="width: 72%;"></div>
+                                    </div>
+                                </div>
+                            </td>
+                            <td><span class="status-pill status-active">Ativo</span></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="patient-info">
+                                    <div class="avatar">JS</div>
+                                    <span class="patient-name">João Silva</span>
+                                </div>
+                            </td>
+                            <td>07/05/2026</td>
+                            <td>
+                                <div class="progress-cell">
+                                    <span>58%</span>
+                                    <div class="progress-bar-container">
+                                        <div class="progress-fill" style="width: 58%;"></div>
+                                    </div>
+                                </div>
+                            </td>
+                            <td><span class="status-pill status-active">Ativo</span></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="patient-info">
+                                    <div class="avatar">CS</div>
+                                    <span class="patient-name">Carlos Santos</span>
+                                </div>
+                            </td>
+                            <td>06/05/2026</td>
+                            <td>
+                                <div class="progress-cell">
+                                    <span>81%</span>
+                                    <div class="progress-bar-container">
+                                        <div class="progress-fill" style="width: 81%;"></div>
+                                    </div>
+                                </div>
+                            </td>
+                            <td><span class="status-pill status-active">Ativo</span></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="patient-info">
+                                    <div class="avatar">AP</div>
+                                    <span class="patient-name">Ana Paula</span>
+                                </div>
+                            </td>
+                            <td>05/05/2026</td>
+                            <td>
+                                <div class="progress-cell">
+                                    <span>65%</span>
+                                    <div class="progress-bar-container">
+                                        <div class="progress-fill" style="width: 65%;"></div>
+                                    </div>
+                                </div>
+                            </td>
+                            <td><span class="status-pill status-active">Ativo</span></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="patient-info">
+                                    <div class="avatar" style="background-color: var(--text-secondary);">LF</div>
+                                    <span class="patient-name">Lucas Ferreira</span>
+                                </div>
+                            </td>
+                            <td>20/04/2026</td>
+                            <td>
+                                <div class="progress-cell">
+                                    <span>40%</span>
+                                    <div class="progress-bar-container">
+                                        <div class="progress-fill" style="width: 40%; background-color: var(--text-secondary);"></div>
+                                    </div>
+                                </div>
+                            </td>
+                            <td><span class="status-pill status-inactive">Inativo</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="right-column">
+                
+                <div class="widget">
+                    <h3 class="widget-title">Resumo geral</h3>
+                    <div class="summary-total">
+                        <p>Total de pacientes</p>
+                        <h2>24</h2>
+                    </div>
+                    <ul class="summary-list">
+                        <li class="summary-item">
+                            <span>Planos ativos</span>
+                            <span>18</span>
+                        </li>
+                        <li class="summary-item">
+                            <span>Exercicios cadastrados</span>
+                            <span>142</span>
+                        </li>
+                        <li class="summary-item">
+                            <span>Relatórios gerados</span>
+                            <span>36</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="widget activity-widget">
+                    <h3 class="widget-title">Atividades recentes</h3>
+                    <ul class="activity-list">
+                        <li class="activity-item">
+                            <div class="activity-dot"></div>
+                            <div class="activity-text">
+                                <p>Novo plano criado para Jade Campos</p>
+                                <span>08/05/2026 • 10:20</span>
+                            </div>
+                        </li>
+                        <li class="activity-item">
+                            <div class="activity-dot"></div>
+                            <div class="activity-text">
+                                <p>Novo plano criado para João Silva</p>
+                                <span>07/05/2026 • 15:45</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
